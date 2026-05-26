@@ -1,0 +1,6 @@
+{
+  "name": "Volkan",
+  "description": "Sesli komutlara yanıt veren, akıllı rutinler ve cihaz kontrol yeteneklerine sahip yerel şifrelenmiş mobil asistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
